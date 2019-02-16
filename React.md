@@ -64,3 +64,10 @@ React
     unecessary renders.
   - For obvious reasons do not mutate state directly and you should use
     immutable style to update state.
+
+## Portals
+  - Portals are used to render a child any where in the dom heirarchy, this is
+    useful for children that need to break out of their parents dom nodes, like
+    modals and tooltips.
+  - Even though a component is rendered in a portal it will still have the same
+    context as it's parent and will bublle up events to it's parent.
