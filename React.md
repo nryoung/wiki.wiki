@@ -56,3 +56,11 @@ React
   - JSX types cannot be an expression
 
 ## Optimizing React
+  - Use React dev tools to tell if your site (or any other) is built with a
+    production build.
+  - React dev tools has an `Highlight Updates` setting that let's you see what
+    components are updating when interacting with your page. Really cool!
+  - `React.PureComponent` and `React.memo` can be used to help prevent
+    unecessary renders.
+  - For obvious reasons do not mutate state directly and you should use
+    immutable style to update state.
