@@ -6,7 +6,6 @@ React
 - server side rendering?
 - Suspense?
 - Component composition?
-- Render props?
 - React lifecycle do's and don'ts?
 
 ## a11y
@@ -82,3 +81,13 @@ React
   - The key prop is provided to allow React to smartly render children lists,
     eg. it wont recreate children that already exist in the list and also exist
     after a DOM update.
+
+## Render props
+  - a render prop is a function prop that a component uses to know what to
+    render.
+  - render props with HoC's are really easy to use.
+  - Using render props with `React.PureComponent` can cause performance issues
+    as the shallow comparison will always sees it as  a new function,
+    even if they render the same thing.
+  - A workaround for the above issue is to make the render function an instance
+    method that way it always points to the same method.
