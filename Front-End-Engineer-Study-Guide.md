@@ -12,3 +12,8 @@ Todo
 - Why do we bundle scripts? Why is 20 files of 50kb each any worse than a single file of 1000Kb? What is your guidance on bundling?
 - How does http/2 affect that guidance?
 - How do you factor browser support into your decisions? What tools do you use?
+- I look for do they have opinions on when to create a component, how components should be organized, why create a method on a component versus an unattached function, versus a module
+- What are some uses of React Context - tell me a time you've used it is one I'd ask for a "senior react" position (whatever that is, you know how I don't like labels like that :P)
+- I would ask about debugging tools, how they use them, what they feel more people should know about
+- What are react's biggest issues
+- what are the biggest issues or annoyances with the tooling around react
