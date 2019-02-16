@@ -71,3 +71,14 @@ React
     modals and tooltips.
   - Even though a component is rendered in a portal it will still have the same
     context as it's parent and will bublle up events to it's parent.
+
+## Reconciliation
+  - React will rebuild the entire component tree if the root node of that tree
+    is changed to a different type.
+  - React will update attributes (if they have changed) if the DOM nodes have
+    the same type.
+  - Same with the style attribute, it will only update the specific styles that
+    have changed if the DOM nodes are the same.
+  - The key prop is provided to allow React to smartly render children lists,
+    eg. it wont recreate children that already exist in the list and also exist
+    after a DOM update.
