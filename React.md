@@ -1,0 +1,58 @@
+React
+=====
+
+## Todo
+- exposing dom refs?
+- server side rendering?
+- Suspense?
+- Component composition?
+- Render props?
+- React lifecycle do's and don'ts?
+
+## a11y
+  - removing outlines from focused objects can mess up keyboard focus abilities
+  - `htmlFor` is the attribute that should be used for labels and corresponding inputs
+  - Programmatically set managing focus back to buttons when things like modals close using `ref`
+  - use jsx-a11y plugin for linting a11y specific issues
+  - test using an actual screen reader
+
+## Code-Splitting
+  -  dynamic import syntax??
+  - Use React.lazy to dynamically import another component at render time
+  - React suspense can be used to show a place holder component until the component is loaded.
+  - Route based code splitting is a good rule of thumb
+  - React.lazy currently only supports default exports but you can work around it by using an intermediate module that re-exports it as default.
+
+## Context
+  - Context lets you broadcast data that might need to be used by different components at different nesting levels. Examples of this are user roles, theme or caching specific data.
+  - Alternatives to Context are inversion of control, where the root component passes down the child component explicitly.
+  - Render props is another alternative to context.
+  - you can pass functions in the context to allow deeply nested components to change the context.
+  - don't directly pass in objects etc as this will cause a rerender on the provider component and force all childe components to re-render as well
+
+## Error Boundaries
+  - Error boundaries do not work for Event handlers, async code, SSR or errors in the error boundary itself.
+  - Error boundaries work like a JS catch block but for components
+  - The whole component tree is umounted when an unhandled exception is thrown in React, this is new in React 16.
+
+## Forwarding Refs
+  - Ref forwarding is an opt-in feature that letes some components take a ref they receive, and pass it further down (in other words, "forward" it) to a child.
+  - You can use `forwardRef` in HoC's to pass the ref down to the correct component that needs it.
+  - You can also set the `displayName` property on forward ref so that devtools will display the name properly.
+
+## Fragments
+  - Fragments allows the ability to return multiple elements without adding extra nodes to the DOM.
+  - You can use fragments in conjunction with `map` to return lists of items, pretty neat stuff!
+
+## HoC's
+  - Mixins are no longer recommended
+  - Don't mutate the original component, use composition
+  - Pass unrelated props through  to the wrapped component
+  - You can use `hoistNonReactStatic` to copy over static methods from the wrapped component.
+  - refs are not passed through as found out in the forward ref section.
+
+## JSX in depth
+  - User defined components must be capitalized when used in jsx 
+  - JSX types cannot be an expression
+
+## Optimizing React
