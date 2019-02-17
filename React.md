@@ -97,3 +97,8 @@ React
   - Strict mode also double invokes `constructor`, `render`, `setState` and
     `getDerivedStateFromProps` methods to ensure they are idempotent. This is
     dev mode only, but it will throw a warning if it detects differences.
+
+## PropTypes
+  - Prop Types are only checked in dev mode for performance reasons.
+  - You can also add `transorm-class-properties` babel plugin to declare default
+    props as a static property on the class itself.
