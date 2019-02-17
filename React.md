@@ -2,7 +2,6 @@ React
 =====
 
 ## Todo
-- Component composition?
 - React lifecycle do's and don'ts?
 
 ## a11y
@@ -132,3 +131,8 @@ function MyComponent() {
     state instead.
   - A common trend is to have specific pages like `home` or `about-us` to be
     SSR'ed for better performance and SEO compatibility.
+
+## Component Composition
+  - For generalized components just have them render `children`, this is called
+    containment and is very useful.
+  - Combining props and composition makes inheritance pretty unecessary.
