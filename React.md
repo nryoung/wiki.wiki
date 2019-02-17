@@ -2,7 +2,6 @@ React
 =====
 
 ## Todo
-- server side rendering?
 - Component composition?
 - React lifecycle do's and don'ts?
 
@@ -120,3 +119,16 @@ function MyComponent() {
   );
 }
 ```
+
+## Server Side Rendering vs Client Side Rendering
+  - SSR allows for better SEO since the HTML is rendered server side.
+  - SSR is much faster when it comes to first meaningful paint.
+  - SSR can be slower when it comes to allowing a user to interact with the
+    page vs CSR, but it seems only in specific cases.
+  - SSR can also be slower when in time to first byte since the server response
+    also includes the rendered HTML, where as CSR just responds with a blank
+    response and the JS scripts.
+  - There is no blank page flicker with CSR, though most CSR show a loading
+    state instead.
+  - A common trend is to have specific pages like `home` or `about-us` to be
+    SSR'ed for better performance and SEO compatibility.
