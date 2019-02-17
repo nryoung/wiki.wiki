@@ -1,6 +1,5 @@
 Todo
 ====
-- What are some benefits of using angular versus react?
 - When might you use a state management system versus not?
 - If you had to roll your own front end framework how might you put it together?
 - What are your thoughts on css-in-js?
@@ -17,3 +16,16 @@ Todo
 - I would ask about debugging tools, how they use them, what they feel more people should know about
 - What are react's biggest issues
 - what are the biggest issues or annoyances with the tooling around react
+
+
+## Angular vs React
+  - Angular is very opinionated on how to structure and write applications built
+    with it.
+  - Angular is a full fledged framework that provides Models Views and
+    Controllers.
+  - Angular supports two data binding out of the box, so you don't need to setup
+    special event listeners when user input changes.
+  - Angular has a whole cli toolset out of the box that makes adding and
+    configure Angular apps a breeze.
+  - Need to research this more, but it seems that Angular makes it easier to
+    write progressive web apps.
