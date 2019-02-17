@@ -3,7 +3,6 @@ React
 
 ## Todo
 - server side rendering?
-- Suspense?
 - Component composition?
 - React lifecycle do's and don'ts?
 
@@ -102,3 +101,22 @@ React
   - Prop Types are only checked in dev mode for performance reasons.
   - You can also add `transorm-class-properties` babel plugin to declare default
     props as a static property on the class itself.
+
+## Suspense
+  - Suspense allows for defining a fallback component for things like lazy
+    loaded components.
+
+For example:
+```
+const OtherComponent = React.lazy(() => import('./OtherComponent'));
+
+function MyComponent() {
+  return (
+    <div>
+      <Suspense fallback={<div>Loading...</div>}>
+        <OtherComponent />
+      </Suspense>
+    </div>
+  );
+}
+```
