@@ -1,9 +1,6 @@
 React
 =====
 
-## Todo
-- React lifecycle do's and don'ts?
-
 ## a11y
   - removing outlines from focused objects can mess up keyboard focus abilities
   - `htmlFor` is the attribute that should be used for labels and corresponding inputs
