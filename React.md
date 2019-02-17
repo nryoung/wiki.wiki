@@ -2,7 +2,6 @@ React
 =====
 
 ## Todo
-- exposing dom refs?
 - server side rendering?
 - Suspense?
 - Component composition?
@@ -91,3 +90,10 @@ React
     even if they render the same thing.
   - A workaround for the above issue is to make the render function an instance
     method that way it always points to the same method.
+
+## Strict Mode
+  - You can enable strict mode on certain parts of your apps to see unsafe
+    lifecycles and use of deprecated API's.
+  - Strict mode also double invokes `constructor`, `render`, `setState` and
+    `getDerivedStateFromProps` methods to ensure they are idempotent. This is
+    dev mode only, but it will throw a warning if it detects differences.
