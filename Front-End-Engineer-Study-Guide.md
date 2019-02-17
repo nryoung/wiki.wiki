@@ -1,6 +1,5 @@
 Todo
 ====
-- When might you use a state management system versus not?
 - If you had to roll your own front end framework how might you put it together?
 - What are your thoughts on css-in-js?
 - What does REST mean to you? (Drilling down) What is the difference between a PUT and a POST? In what situations does it matter?
@@ -29,3 +28,16 @@ Todo
     configure Angular apps a breeze.
   - Need to research this more, but it seems that Angular makes it easier to
     write progressive web apps.
+
+
+## When to use state management
+
+Knowing when to use a state management tool like Redux becomes pretty obvious
+when you have to continously lift state up the component heirarchy and attempt
+to pass state or props through components that don't necessarily care about it.
+This also means it's not practical to use inversion of control either to pass
+down the component with the proper state and props. A good example of when Redux
+would be useful is when implementing an alerting system app wide. You only need
+to give access to the Redux store to the alert component and you can do cool
+things like prevent other components in the heirarchy fire events of the same
+type etc.
