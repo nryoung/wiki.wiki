@@ -1,5 +1,3 @@
-# Git
-
 Commands and info about Git that I find useful
 
 
