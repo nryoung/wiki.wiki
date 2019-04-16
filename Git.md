@@ -27,3 +27,9 @@ Switch to the branch and then:
 ```bash
 git push origin -u new-name
 ```
+
+## Making a new branch with a different base than `master`
+
+```bash
+git branch -b <new-branch> <branch-you-want-track>
+```
