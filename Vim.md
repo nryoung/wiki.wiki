@@ -13,3 +13,19 @@ Then invoke the vim builtin sort function:
 ```
 :sort
 ```
+
+## Zoom in vim pane that you are on
+for vsplits:
+```
+c-w-|
+``` 
+
+for hsplits:
+```
+c-w-_
+```
+
+to restore panes back:
+```
+c-w-=
+```
