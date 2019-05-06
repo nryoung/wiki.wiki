@@ -29,3 +29,9 @@ to restore panes back:
 ```
 c-w-=
 ```
+
+## Search and replace within a range
+since I always forget how to do this:
+```
+5,12s/foo/bar/g
+```
