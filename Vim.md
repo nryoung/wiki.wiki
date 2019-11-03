@@ -35,3 +35,8 @@ since I always forget how to do this:
 ```
 5,12s/foo/bar/g
 ```
+
+## Install plugins for `coc.nvim`
+```
+:CocInstall coc-tsserver coc-eslint coc-json coc-prettier coc-css
+```
